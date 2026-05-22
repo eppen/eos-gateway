@@ -1,0 +1,30 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: eos-gateway
+
+eos:
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=EOS;encrypt=true;trustServerCertificate=true
+    username: eos_reader
+    password:
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  token-max-age-hours: 24
+
+integration:
+  ticket-secret: change-me-eos-ticket-secret
+  ticket-ttl-seconds: 120
+  frame-ancestors: ""
+  apps:
+    davinci:
+      enabled: true
+      base-url: http://127.0.0.1:8080
+      resource: ""
+      default-redirect: "/#/projects"
+      embedded-param: true
+      allowed-redirects:
+        - "/#/projects"
+        - "/share.html"
+        - "/share.html#/share/dashboard"
