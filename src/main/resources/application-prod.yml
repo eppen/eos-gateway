@@ -1,0 +1,12 @@
+eos:
+  datasource:
+    url: ${EOS_DATASOURCE_URL}
+    username: ${EOS_DATASOURCE_USERNAME}
+    password: ${EOS_DATASOURCE_PASSWORD}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+integration:
+  ticket-secret: ${INTEGRATION_TICKET_SECRET}
+  apps:
+    davinci:
+      base-url: ${DAVINCI_BASE_URL}

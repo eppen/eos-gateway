@@ -1,0 +1,12 @@
+eos:
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=EOS;encrypt=true;trustServerCertificate=true
+    username: eos_reader
+    password:
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+integration:
+  ticket-secret: change-me-eos-ticket-secret
+  apps:
+    davinci:
+      base-url: http://127.0.0.1:8080
